@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/apimovierwd/static/css/main.32e61399.css",
+    "main.js": "/apimovierwd/static/js/main.7f22bf78.js",
+    "index.html": "/apimovierwd/index.html",
+    "main.32e61399.css.map": "/apimovierwd/static/css/main.32e61399.css.map",
+    "main.7f22bf78.js.map": "/apimovierwd/static/js/main.7f22bf78.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.32e61399.css",
+    "static/js/main.7f22bf78.js"
+  ]
+}
